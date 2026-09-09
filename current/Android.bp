@@ -17,7 +17,6 @@ prebuilt_bootclasspath_fragment {
     apex_available: ["com.android.nfcservices"],
     licenses: ["nfcservices-module-sdk_Android-Apache-2.0"],
     contents: ["framework-nfc"],
-    min_sdk_version: "37",
     fragments: [
         {
             apex: "com.android.art",
